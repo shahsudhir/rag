@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pypdf
+psycopg[binary]
+
+pgvector
+sentence-transformers
+langchain

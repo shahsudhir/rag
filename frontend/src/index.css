@@ -1,0 +1,14 @@
+@import "tailwindcss";
+/* Optional: Custom button/input styles */
+/* .btn {
+  @apply font-bold py-3 px-6 rounded-lg transition;
+}
+.btn-primary {
+  @apply bg-indigo-600 hover:bg-indigo-700 text-white;
+}
+.input {
+  @apply px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500;
+}
+.file-input {
+  @apply file:btn file:btn-primary file:mr-4;
+} */
