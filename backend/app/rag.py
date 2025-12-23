@@ -58,7 +58,7 @@ def generate_answer(question: str) -> str:
     
     context = "\n\n".join(chunks)
     prompt = f"""
-You are an expert resume analyst. Answer the question based on the provided document context.
+You are an expert Q A expert analyst. Answer the question based on the provided document context.
 
 If the information is directly present or can be reasonably inferred from the context, provide a detailed, natural answer.
 
